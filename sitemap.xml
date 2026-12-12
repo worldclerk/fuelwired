@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fuelwired.com/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://fuelwired.com/about.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://fuelwired.com/leadership-changes.html</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/feed.xml</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.3</priority></url>
+  <url><loc>https://fuelwired.com/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://fuelwired.com/about.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://fuelwired.com/leadership-changes.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/feed.xml</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.3</priority></url>
+  <url><loc>https://fuelwired.com/article-china-and-europe-lead-a-global-push-for-electrification.html</loc><lastmod>2026-12-12</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-64-of-britons-say-new-data-centers-would-hurt-the-environment.html</loc><lastmod>2026-12-12</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-iea-sees-russian-refining-at-decades-low.html</loc><lastmod>2026-12-12</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-spains-shift-to-the-right-could-transform-its-energy-future.html</loc><lastmod>2026-12-12</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-oil-falls-to-august-low.html</loc><lastmod>2026-12-11</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-mbs-to-skip-g20-as-houthi-threat-escalates.html</loc><lastmod>2026-12-11</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-the-harsh-economics-behind-venezuelas-oil-comeback.html</loc><lastmod>2026-12-11</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
@@ -90,8 +94,4 @@
   <url><loc>https://fuelwired.com/article-weatherford-agrees-to-acquire-norways-inflowcontrol-in-all-cash-deal.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-us-tightens-the-noose-on-irans-oil-revenues.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-india-eases-curbs-on-chinese-tankers-for-gulf-oil-imports.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-dangote-group-plans-68-billion-expansion-in-africa.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-slb-wins-contracts-for-chevron-ventures-venezuela-drilling-plans.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-climate-groups-to-sue-equinor-over-oil-and-gas-expansion.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-us-japan-row-over-550-billion-japanese-investment-escalates.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
 </urlset>
