@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fuelwired.com/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://fuelwired.com/about.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://fuelwired.com/leadership-changes.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/feed.xml</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.3</priority></url>
+  <url><loc>https://fuelwired.com/</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://fuelwired.com/about.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://fuelwired.com/leadership-changes.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/feed.xml</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>0.3</priority></url>
+  <url><loc>https://fuelwired.com/article-exxon-hits-11-million-bpd-in-guyana-but-its-newest-block-is-in-limbo.html</loc><lastmod>2026-12-13</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-britains-energy-storage-push-risks-deepening-dependence-on-china.html</loc><lastmod>2026-12-13</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-hawaiian-electric-gets-up-to-3b-doe-infrastructure-loan.html</loc><lastmod>2026-12-13</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-germanys-renewable-energy-boom-enters-a-critical-new-phase.html</loc><lastmod>2026-12-13</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-airlines-face-18-higher-fuel-spending-as-cheap-hedges-expire.html</loc><lastmod>2026-12-12</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-china-and-europe-lead-a-global-push-for-electrification.html</loc><lastmod>2026-12-12</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-64-of-britons-say-new-data-centers-would-hurt-the-environment.html</loc><lastmod>2026-12-12</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-iea-sees-russian-refining-at-decades-low.html</loc><lastmod>2026-12-12</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
@@ -89,9 +94,4 @@
   <url><loc>https://fuelwired.com/article-germanys-suedlink-grid-project-secures-over-1b-eib-loan.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-us-oil-inventories-climb-again.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-oil-and-gas-contractors-turn-to-niche-growth-avenues-as-their-core-market-shrink.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-dht-acquires-contracts-for-ten-new-vlccs-from-qct.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-iran-urges-households-to-cut-heating-as-gas-output-edges-higher.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-weatherford-agrees-to-acquire-norways-inflowcontrol-in-all-cash-deal.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-us-tightens-the-noose-on-irans-oil-revenues.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-india-eases-curbs-on-chinese-tankers-for-gulf-oil-imports.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
 </urlset>
