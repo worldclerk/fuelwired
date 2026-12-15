@@ -1,9 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fuelwired.com/</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://fuelwired.com/about.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://fuelwired.com/leadership-changes.html</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/feed.xml</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>0.3</priority></url>
+  <url><loc>https://fuelwired.com/</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://fuelwired.com/about.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://fuelwired.com/leadership-changes.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/feed.xml</loc><lastmod>2026-12-15</lastmod><changefreq>daily</changefreq><priority>0.3</priority></url>
+  <url><loc>https://fuelwired.com/article-oil-rises-as-supply-risks-cloud-surplus-outlook.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-china-shale-oil-production-to-top-10mm-tons-soon-cctv-says.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-chinas-oil-demand-has-peaked-but-its-crude-imports-havent.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-trinidad-is-feeding-its-lng-plant-and-starving-its-chemical-industry.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-chinas-shale-oil-bet-pays-off.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-baker-hughes-to-sell-subsea-business-to-expro-for-35b-retain-47-pct.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-5-energy-stocks-to-watch-as-holiday-trading-thins-and-gulf-risks-linger.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-kistos-completes-acquisition-of-30-percent-abbey-baker-gas-stake.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-north-america-adds-rigs-again.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-colombia-venezuela-to-revive-idle-gas-deal.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-who-owns-serica-the-28-billon-buyer-of-bps-north-sea-business.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-ithaca-picks-former-eni-executive-to-lead-next-phase-of-expansion.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-iraqs-kirkuk-ceyhan-pipeline-faces-fresh-disruption.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-totalenergies-to-sell-yanga-and-sendji-stakes-to-perenco.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-dr-copper-is-flashing-a-global-recession-warning.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-trump-wants-china-to-refine-american-oil.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-usa-oil-gas-workforce-hits-fresh-2026-low.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-has-the-us-really-stopped-iranian-oil-or-is-it-just-repeating-2018.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-indias-midwest-energy-to-boost-domestic-rare-earth-output.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-uk-fuel-retailers-under-fire-over-wartime-pump-prices.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-bp-agrees-north-sea-sale-to-serica-us-gas-partnership-with-socar.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-uk-says-russia-targeted-its-energy-sector-in-cyber-attack-in-june.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-analyst-looks-beyond-headline-crude-prices.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-aker-solutions-wins-five-year-brunei-brownfield-contract.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-bp-to-divest-uk-north-sea-assets-to-serica-for-up-to-36bn.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-oecd-oil-stocks-keep-draining-as-us-emergency-reserve-falls.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-qatarenergy-cuts-indias-biggest-lng-contract-by-a-third-for-2027.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-four-key-talking-points-for-trump-and-xi-at-the-g20.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-iraq-to-remain-with-opec.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-baker-hughes-to-divest-ssps-subsea-business-to-expro-for-35bn.html</loc><lastmod>2026-12-14</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-exxon-hits-11-million-bpd-in-guyana-but-its-newest-block-is-in-limbo.html</loc><lastmod>2026-12-13</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-britains-energy-storage-push-risks-deepening-dependence-on-china.html</loc><lastmod>2026-12-13</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-hawaiian-electric-gets-up-to-3b-doe-infrastructure-loan.html</loc><lastmod>2026-12-13</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
@@ -22,7 +52,9 @@
   <url><loc>https://fuelwired.com/article-loading-resumes-at-key-med-port-for-saudi-crude.html</loc><lastmod>2026-12-11</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-us-oil-drilling-inches-up-just-as-prices-crash.html</loc><lastmod>2026-12-11</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-australias-federal-court-upholds-north-west-shelf-life-extension.html</loc><lastmod>2026-12-11</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-oap2027-to-bring-southeast-asias-offshore-industry-together-in-kuala-lumpur.html</loc><lastmod>2026-12-11</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-inside-the-new-law-designed-to-unlock-americas-energy-potential.html</loc><lastmod>2026-12-11</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-how-european-refineries-are-adapting-crude-slates-after-hormuz-prc-europe-2027.html</loc><lastmod>2026-12-11</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-reliance-settles-kg-d6-gas-migration-dispute-for-18bn.html</loc><lastmod>2026-12-11</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-oil-gas-prices-see-contrasting-moves.html</loc><lastmod>2026-12-11</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-us-oil-rig-count-inches-up-just-as-prices-crash.html</loc><lastmod>2026-12-11</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
@@ -62,36 +94,4 @@
   <url><loc>https://fuelwired.com/article-airlines-face-a-costly-battle-to-decarbonize-by-2050.html</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-striking-apache-workers-offshore-uk-win-pay-deal.html</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-rovtech-takes-tech-from-north-sea-to-front-lines.html</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-americans-are-more-worried-about-heating-bills-than-christmas-gifts.html</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-rystad-sees-global-lng-output-jumping-66-million-tonnes-in-2027.html</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-russias-baltic-crude-oil-exports-rise-73-as-refining-slumps.html</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-cancambria-energy-signs-loi-for-hungary-tight-gas-project.html</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-cambodia-approves-angkor-resources-block-viii-drilling-tender.html</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-iran-shuts-down-public-institutions-as-energy-crisis-deepens.html</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-tanker-owners-grow-increasingly-wary-of-transfers-outside-hormuz.html</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-china-oil-demand-at-record-low-following-iran-war-sinopec-says.html</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-chinas-solar-overcapacity-set-to-persist-into-2027.html</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-slb-petrobras-deploy-subsea-electris-hfr-valve-in-búzios-field.html</loc><lastmod>2026-12-10</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-oil-steadies-in-light-trading.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-exxon-takes-over-roraima-block-off-guyana.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-qatarenergy-ceo-talks-nfe-project-asset-damage-and-trust.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-valero-completes-houston-refinery-acquisition-targets-2027-restart.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-who-carries-the-risk-in-europes-ccs-value-chain-decarbon-2027.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-iraqs-pivot-toward-egypt-could-reshape-middle-eastern-energy-flows.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-beach-bolsters-taroom-trough-position-as-santos-exits-southern-part.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-battery-storage-is-repurposing-a-third-of-uk-coal-power-plants.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-usa-invites-oil-traders-to-talk-boosting-mideast-flows.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-senegal-woodside-pursue-talks-on-potential-sangomar-expansion.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-china-expands-its-ai-and-energy-footprint-across-central-asia.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-kingdom-tower-hit-as-houthis-take-aim-at-saudi-arabias-skyline.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-what-would-an-oil-market-without-opec-mean.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-washingtons-g20-guest-list-reveals-its-growing-interest-in-eurasia.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-altagas-and-vopak-commit-3475m-to-expand-lpg-exports.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-the-architect-of-irans-220-billion-shadow-oil-network-is-back-in-business.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-petrobras-unveils-its-biggest-investment-plan-in-more-than-a-decade.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-eia-further-reduces-2026-oil-crunch-forecast.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-quality-problems-cut-us-demand-for-venezuelan-oil.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-germanys-suedlink-grid-project-secures-over-1b-eib-loan.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-us-oil-inventories-climb-again.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-oil-and-gas-contractors-turn-to-niche-growth-avenues-as-their-core-market-shrink.html</loc><lastmod>2026-12-09</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
 </urlset>
