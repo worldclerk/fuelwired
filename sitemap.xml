@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fuelwired.com/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://fuelwired.com/about.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://fuelwired.com/leadership-changes.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/feed.xml</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.3</priority></url>
+  <url><loc>https://fuelwired.com/</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://fuelwired.com/about.html</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://fuelwired.com/leadership-changes.html</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/feed.xml</loc><lastmod>2026-12-20</lastmod><changefreq>daily</changefreq><priority>0.3</priority></url>
+  <url><loc>https://fuelwired.com/article-eu-releases-around-3b-modernization-fund-for-clean-energy.html</loc><lastmod>2026-12-20</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-germany-may-need-50-new-power-plants-to-keep-the-lights-on.html</loc><lastmod>2026-12-19</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-the-ai-boom-is-fueling-a-new-copper-rush-in-latin-america.html</loc><lastmod>2026-12-19</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-mit-is-testing-additives-that-could-stretch-us-uranium-fuel-further.html</loc><lastmod>2026-12-19</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-sunlight-recycling-trick-could-dent-chinas-metals-grip.html</loc><lastmod>2026-12-19</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-eu-forces-board-another-russian-shadow-fleet-tanker.html</loc><lastmod>2026-12-19</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-australias-largest-untapped-gas-resource-faces-a-funding-crunch.html</loc><lastmod>2026-12-19</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-oil-posts-biggest-weekly-gain-in-two-months.html</loc><lastmod>2026-12-18</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-wright-says-china-oil-deal-would-only-involve-private-business.html</loc><lastmod>2026-12-18</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-can-elon-musk-really-launch-millions-of-data-centers-into-space.html</loc><lastmod>2026-12-18</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
@@ -88,10 +94,4 @@
   <url><loc>https://fuelwired.com/article-chinas-40-billion-push-into-central-asia-reaches-outer-space.html</loc><lastmod>2026-12-16</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-analysts-examine-gulf-security-petrodollar-mechanism.html</loc><lastmod>2026-12-16</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-dallas-fed-americas-oil-patch-is-no-longer-chasing-higher-prices.html</loc><lastmod>2026-12-16</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-east-anglia-three-starts-supplying-uk-grid.html</loc><lastmod>2026-12-16</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-iron-ore-hits-a-four-year-low-with-a-bigger-surplus-coming-in-2027.html</loc><lastmod>2026-12-16</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-argentinas-shale-boom-leaves-its-refineries-short-of-heavy-crude.html</loc><lastmod>2026-12-16</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-we-are-changing-bp-ceo-says.html</loc><lastmod>2026-12-16</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-g20-summit-exposes-deep-divisions-between-trump-and-europe-over-russia.html</loc><lastmod>2026-12-16</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-canadian-oil-and-gas-ma-hits-highest-level-since-2014.html</loc><lastmod>2026-12-16</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
 </urlset>
