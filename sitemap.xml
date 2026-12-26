@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fuelwired.com/</loc><lastmod>2026-12-25</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://fuelwired.com/about.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://fuelwired.com/leadership-changes.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/feed.xml</loc><lastmod>2026-12-25</lastmod><changefreq>daily</changefreq><priority>0.3</priority></url>
+  <url><loc>https://fuelwired.com/</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://fuelwired.com/about.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://fuelwired.com/leadership-changes.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/feed.xml</loc><lastmod>2026-12-26</lastmod><changefreq>daily</changefreq><priority>0.3</priority></url>
+  <url><loc>https://fuelwired.com/article-trump-signs-farm-policy-package-in-biofuel-boost.html</loc><lastmod>2026-12-26</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-worlds-largest-wind-farm-begins-operations-in-north-sea.html</loc><lastmod>2026-12-25</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-can-nigeria-become-an-oil-powerhouse-and-a-clean-energy-leader.html</loc><lastmod>2026-12-25</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-devon-faces-50mm-court-order-in-wastewater-row.html</loc><lastmod>2026-12-25</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-ven-grants-shell-exploration-license-for-offshore-field.html</loc><lastmod>2026-12-25</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-nnpc-starts-up-first-pipeline-to-carry-gas-to-abuja.html</loc><lastmod>2026-12-25</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-chinese-oil-company-expands-in-peru.html</loc><lastmod>2026-12-25</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
@@ -90,8 +94,4 @@
   <url><loc>https://fuelwired.com/article-rbc-challenges-2027-oil-glut-forecasts-and-warns-of-120-crude.html</loc><lastmod>2026-12-22</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-oil-prices-slip-as-saudi-crude-exports-hit-an-eight-month-high.html</loc><lastmod>2026-12-21</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-oil-extends-gains-as-supply-risks-mount.html</loc><lastmod>2026-12-21</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-refinery-attacks-push-russia-oil-output-to-23-year-low.html</loc><lastmod>2026-12-21</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-china-ships-505-kilograms-of-gallium-to-a-us-market-that-needs-20-tons.html</loc><lastmod>2026-12-21</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-saudi-arabia-overtakes-russia-as-chinas-top-oil-supplier-in-november.html</loc><lastmod>2026-12-21</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-drilling-completed-for-romanias-neptun-deep-gas-project.html</loc><lastmod>2026-12-21</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
 </urlset>
