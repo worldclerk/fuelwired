@@ -1,10 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fuelwired.com/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://fuelwired.com/about.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://fuelwired.com/leadership-changes.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/feed.xml</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.3</priority></url>
+  <url><loc>https://fuelwired.com/</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://fuelwired.com/about.html</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://fuelwired.com/leadership-changes.html</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/feed.xml</loc><lastmod>2027-01-02</lastmod><changefreq>daily</changefreq><priority>0.3</priority></url>
+  <url><loc>https://fuelwired.com/article-israel-reviews-domestic-gas-needs-before-setting-export-policy.html</loc><lastmod>2027-01-02</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-iran-war-triggers-widespread-disruptions-across-gulf-energy-ports.html</loc><lastmod>2027-01-02</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-deadly-airstrikes-sweep-iraq-as-us-embassy-comes-under-attack.html</loc><lastmod>2027-01-02</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-us-and-israel-reignite-iran-war-with-massive-wave-of-strikes.html</loc><lastmod>2027-01-02</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-cubas-critical-minerals-come-under-scrutiny-after-us-strike.html</loc><lastmod>2027-01-01</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-democrats-prepare-to-challenge-trumps-grip-on-us-foreign-policy.html</loc><lastmod>2027-01-01</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-karpowership-deploys-1st-of-2-power-barges-in-venezuela.html</loc><lastmod>2027-01-01</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fuelwired.com/article-mexico-bets-billions-on-renewables-after-years-of-oil-and-gas-dominance.html</loc><lastmod>2027-01-01</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-mexico-pushes-to-revive-cuba-oil-shipments.html</loc><lastmod>2027-01-01</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-chinas-economic-support-to-cuba-faces-test.html</loc><lastmod>2027-01-01</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-stellantis-offloads-stake-in-usa-battery-jv.html</loc><lastmod>2027-01-01</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
@@ -87,11 +94,4 @@
   <url><loc>https://fuelwired.com/article-crude-falls-as-stronger-dollar-limits-gains.html</loc><lastmod>2026-12-28</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-houthi-attack-kills-2-injures-dozens-in-riyadh.html</loc><lastmod>2026-12-28</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
   <url><loc>https://fuelwired.com/article-is-greece-europes-last-great-gas-exploration-frontier.html</loc><lastmod>2026-12-28</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-why-iraq-wont-leave-opec-in-2027.html</loc><lastmod>2026-12-28</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-europes-russian-lng-ban-arrives-with-gas-storage-at-five-year-low.html</loc><lastmod>2026-12-28</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-gazprom-starts-work-on-2-northern-gas-pipelines-in-domestic-expansion.html</loc><lastmod>2026-12-28</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-north-america-drops-more-than-60-rigs-week-on-week.html</loc><lastmod>2026-12-28</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-petroecuador-halts-output-at-key-refinery.html</loc><lastmod>2026-12-28</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-us-doe-proposes-rule-restricting-power-grid-equipment-imports.html</loc><lastmod>2026-12-28</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
-  <url><loc>https://fuelwired.com/article-patagonia-wants-a-share-of-argentinas-51-billion-lng-boom.html</loc><lastmod>2026-12-28</lastmod><changefreq>never</changefreq><priority>0.8</priority></url>
 </urlset>
